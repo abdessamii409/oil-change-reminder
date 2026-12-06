@@ -30,8 +30,16 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
-.env*.local
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Android packages and local build output
+/builds/
+*.apk
+*.aab
+*.keystore
 
 # typescript
 *.tsbuildinfo

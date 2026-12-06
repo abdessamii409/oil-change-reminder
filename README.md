@@ -1,10 +1,22 @@
-# Motorcycle mileage, oil, and fuel tracker
+# Oil Change Reminder
 
-An offline-first Expo app for one motorcycle. It turns daily distance entries
-into an odometer and oil-change reminder, and turns fuel spending into volume,
-cost, and full-tank consumption statistics.
+An open-source Android app for tracking motorcycle mileage, oil changes, and
+fuel costs. Log how far you ride, see when your next oil change is due, and track
+fuel consumption from one full tank to the next. Your data is stored on your
+device, so the app works offline.
 
-## Included in the MVP
+The app is working and ready to try. It's an early version, and the features
+and interface may change as the project develops.
+
+## Feedback and feature ideas
+
+Have you found a bug or thought of something you'd like added to the app?
+Feel free to [open a GitHub issue](https://github.com/abdessamii409/oil-change-reminder/issues/new).
+For a bug, share your Android version and the steps to reproduce it. For a feature
+idea, tell us what you'd like to do and how it would help you. Ideas are welcome
+even if you don't plan to write any code.
+
+## Features
 
 - One locally stored motorcycle profile
 - Mileage-based oil-change status (no time-based oil interval)
@@ -28,18 +40,28 @@ happened, the rider can add unrecorded litres, subtract lost/removed litres,
 keep an estimated result, or exclude that period. Exclusion affects only
 consumption statistics; the expense remains in cost totals.
 
-## Run and verify
+## Run locally
+
+Install Node.js 24, then run the following from the project folder to install
+dependencies and start Expo.
 
 ```sh
-npm run android
+npm ci
+npm start
+```
+
+Open the project in a compatible version of Expo Go. To build and run the native
+Android app, set up the Android SDK and a JDK (Java 21 was used for the local
+build), then run `npm run android`. The native build supports Android
+notifications, which are disabled in Expo Go for this project.
+
+## Checks
+
+```sh
 npm run typecheck
 npm test
 ```
 
-The main app works in Expo Go. Android notification scheduling requires a
-development or release build; the settings screen reports this clearly in Expo
-Go. The `expo-notifications` config plugin is already included for installable
-builds.
+## License
 
-All application data is kept in the on-device SQLite database. There is no
-account, cloud sync, GPS tracking, or external vehicle database in this MVP.
+[MIT](LICENSE)
