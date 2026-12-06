@@ -1,12 +1,21 @@
 # Oil Change Reminder
 
-An open-source Android app for tracking motorcycle mileage, oil changes, and
+**Platform: Android phones only.**
+
+An open-source mobile app for tracking motorcycle mileage, oil changes, and
 fuel costs. Log how far you ride, see when your next oil change is due, and track
 fuel consumption from one full tank to the next. Your data is stored on your
 device, so the app works offline.
 
 The app is working and ready to try. It's an early version, and the features
 and interface may change as the project develops.
+
+## Install on Android
+
+Open the [v1.0.0 pre-release](https://github.com/abdessamii409/oil-change-reminder/releases/tag/v1.0.0)
+and download `oil-change-reminder-arm64-v1.0.0.apk` from **Assets**. The APK
+requires an ARM64 Android phone running Android 7.0 or later. Open the APK on
+your phone and allow installation from that source if Android prompts you.
 
 ## Feedback and feature ideas
 
