@@ -1,6 +1,5 @@
 # Oil Change Reminder
 
-**Platform: Android phones only.**
 
 An open-source mobile app for tracking motorcycle mileage, oil changes, and
 fuel costs. Log how far you ride, see when your next oil change is due, and track
